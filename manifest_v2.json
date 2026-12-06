@@ -1,0 +1,53 @@
+{
+  "item": {
+    "id": "com.pengminglang.ovalracing",
+    "restype": "quick_app",
+    "name": "像素环线",
+    "description": "一款手环上的像素方程式赛车快应用。在三条环形车道上卡位、换线和超车。\n\n## 车库与试驾\n10 台车各有不同的极速、加速和弯速。三台基础车可直接使用，其他车用比赛获得的游戏金币解锁。选车后可以试驾一圈，熟悉起步和转弯。\n\n## 赛制与操作\n公开赛和冠军组各跑 4 圈，目标是第一。追击赛跑 3 圈，目标是进入前三。三个赛制分别记录成绩。比赛时点内外道按钮或左右滑动换道。前方卡位时注意等位提示，等有空隙再并线。比赛界面显示当前名次、圈数和车速。\n\n## 回放、成绩和退出\n完赛后可以在特写与全景之间切换，回看本场冠军冲线。成绩、金币和纪录按自己的表现结算。比赛中使用返回会先暂停，再返回车库，在车库再次返回即可退出。回放期间按返回可跳过。\n\n## English\nPixel Circuit is a three-lane pixel racing quick app. Compare ten cars and unlock additional ones with in-game coins. Open and Champion races run four laps. Pursuit runs three laps and targets a top-three finish. Tap the lane controls or swipe sideways to change lanes. Watch the winner from two replay angles while keeping your own results and rewards. Back pauses a race, then returns to the garage. Back from the garage exits the app.",
+    "preview": [
+      "media/1-从车库选车.jpg",
+      "media/2-在环线上争位.jpg",
+      "media/像素环线-1.6.4-冠军冲线.webp"
+    ],
+    "icon": "media/像素环线-Box图标.webp",
+    "cover": "media/像素环线-3比2头图.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "小红书｜玩法演示",
+      "url": "https://www.xiaohongshu.com/explore/6b129994000000000401a275?xsec_token=ABj6909uCR5nArWMFQ1tlXWS2lshFC0eGWw3IHkAer03w=&xsec_source=pc_user",
+      "icon": "video-camera"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.6.5",
+      "file_name": "downloads/像素环线-1.6.5-作者签名.rpk",
+      "versionCode": 15
+    },
+    "xmb10nfc": {
+      "version": "1.6.5",
+      "file_name": "downloads/像素环线-1.6.5-作者签名.rpk",
+      "versionCode": 15
+    },
+    "xmb11": {
+      "version": "1.6.5",
+      "file_name": "downloads/像素环线-1.6.5-作者签名.rpk",
+      "versionCode": 15
+    },
+    "xmb11nfc": {
+      "version": "1.6.5",
+      "file_name": "downloads/像素环线-1.6.5-作者签名.rpk",
+      "versionCode": 15
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
